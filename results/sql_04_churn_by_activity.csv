@@ -1,0 +1,5 @@
+IsActiveMember,Gender,customers,churned,churn_rate_pct
+0,Female,2259,725,32.09
+0,Male,2590,577,22.28
+1,Female,2284,414,18.13
+1,Male,2867,321,11.2
