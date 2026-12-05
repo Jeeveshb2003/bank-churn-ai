@@ -1,0 +1,18 @@
+{
+  "top_drivers": "Age (raises risk), NumOfProducts (non-linear / mixed effect), IsActiveMember (lowers risk), Gender (lowers risk), Geography_Germany (raises risk)",
+  "segments": {
+    "Low": {
+      "stats": "5,816 customers (58%), actual churn 5.4%, avg age 35, 1.67 products, 59% active, avg balance $65,036; holds 15% of all churners.",
+      "recommendation": "Maintain service quality; low-cost loyalty touches and monitor for drift in activity or product count."
+    },
+    "Medium": {
+      "stats": "2,340 customers (23%), actual churn 22.2%, avg age 41, 1.26 products, 50% active, avg balance $94,567; holds 25% of all churners.",
+      "recommendation": "Re-engagement campaigns: nudge inactive members with usage incentives and cross-sell a second suitable product, since 2-product customers churn least."
+    },
+    "High": {
+      "stats": "1,844 customers (18%), actual churn 65.4%, avg age 48, 1.44 products, 28% active, avg balance $89,654; holds 59% of all churners.",
+      "recommendation": "Priority retention outreach: relationship-manager calls and tailored offers for older, inactive customers with few products; review product bundles (3-4 product holders churn heavily) and Germany-specific service gaps."
+    }
+  },
+  "backend": "template"
+}

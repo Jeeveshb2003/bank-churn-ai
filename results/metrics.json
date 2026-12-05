@@ -1,0 +1,42 @@
+{
+  "dataset_rows": 10000,
+  "train_rows": 8000,
+  "test_rows": 2000,
+  "seed": 42,
+  "models": {
+    "Logistic Regression (baseline)": {
+      "roc_auc": 0.7748056222632493,
+      "recall": 0.714987714987715,
+      "precision": 0.386968085106383,
+      "f1": 0.5021570319240725,
+      "confusion_matrix": [
+        [
+          1132,
+          461
+        ],
+        [
+          116,
+          291
+        ]
+      ],
+      "cv_roc_auc_train_mean": 0.7659889628338357
+    },
+    "XGBoost": {
+      "roc_auc": 0.8635877788420161,
+      "recall": 0.7297297297297297,
+      "precision": 0.5284697508896797,
+      "f1": 0.6130030959752322,
+      "confusion_matrix": [
+        [
+          1328,
+          265
+        ],
+        [
+          110,
+          297
+        ]
+      ],
+      "cv_roc_auc_train_mean": 0.8622651231327831
+    }
+  }
+}
