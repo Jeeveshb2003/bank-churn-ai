@@ -85,7 +85,7 @@ cd bank-churn-ai
 python3 -m venv .venv && source .venv/bin/activate   # Windows: .venv\Scripts\activate
 pip install -r requirements.txt
 
-./run_all.sh            # full pipeline, about 10 seconds
+bash run_all.sh         # full pipeline, about 10 seconds
 streamlit run app.py    # dashboard at http://localhost:8501
 ```
 On Windows without bash, run the steps inside `src/` in order:
